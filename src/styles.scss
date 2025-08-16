@@ -15,6 +15,17 @@ html {
   ));
 }/* You can add global styles to this file, and also import other style files */
 
+:root {
+  --primary-color: #3e2622;
+  --secondary-color: #6b4c3b;
+  --success-color: #a67c52;
+  --title-color: #ffde58;
+  --text-color: #ffffff;
+
+  --textfont: 'Ruda', sans-serif;
+  --headerfont: 'Rowdies', sans-serif;
+}
+
 $primary-color: #3e2622;
 $secondary-color: #6b4c3b;
 $success-color: #a67c52;

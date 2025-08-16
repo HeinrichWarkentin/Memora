@@ -1,0 +1,10 @@
+@if(spiel() === 'read3times') {
+    <app-read3times [vers]="vers()" [textstelle]="textstelle()"></app-read3times>
+}
+@if (spiel() === 'read3distraction') {
+  <app-read3distraction   [vers]="vers()" [textstelle]="textstelle()"></app-read3distraction>
+}
+@if (spiel() === 'readwithemogji') {
+  <app-readwithemogji   [vers]="vers()" [textstelle]="textstelle()"></app-readwithemogji>
+}
+

@@ -1,0 +1,15 @@
+<div class="game-body">
+  <div class="game-task game-body-child">
+    <div class="game-instructions">
+      <h2>{{ instructions }}</h2>
+    </div>
+    <div class="game-contents">
+      <p>{{ vers() }}</p>
+      <br />
+      <p>{{ textstelle() }}</p>
+    </div>
+  </div>
+  <div class="game-control game-body-child">
+    <button mat-fab extended (click)="nextVerse()" >Weiter</button>
+  </div>
+</div>
