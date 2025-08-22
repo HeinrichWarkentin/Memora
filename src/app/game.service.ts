@@ -22,10 +22,10 @@ export class GameService {
   ]
 
 
-  currentGameIndex: number = 0;
+  currentGameIndex: number = 1;
   currentVerseIndex: number = 0;
 
-  currentGame: string = 'read3times'; // Default game
+  currentGame: string = 'read3distraction'; // Default game
   currentVerse: string = 'Wenn ich in Sprachen der Menschen und der Engel redete, aber keine Liebe hätte, so wäre ich ein tönendes Erz oder eine klingende Schelle.';
   currentReference: string = '1. Korinther 13,1';
 

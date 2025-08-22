@@ -1,1 +1,29 @@
-<p>read3distraction works!</p>
+<div class="game-body">
+  <div class="game-task game-body-child">
+    <div class="game-instructions">
+      <h2>{{ instructions }}</h2>
+    </div>
+    <img
+        *ngFor="let cloud of clouds"
+        [src]="'assets/images/cloud.png'"
+        alt="Distraction Image"
+        class="distraction-image"
+        [ngClass]="{
+          'fly-left': cloud.direction === 'left',
+          'fly-right': cloud.direction === 'right'
+        }"
+        [style.z-index]="cloud.zIndex"
+        [style.top]="cloud.top"
+        [style.left]="cloud.start"
+        [attr.data-id]="cloud.id"
+      />
+    <div class="game-contents">
+      <p>{{ vers() }}</p>
+      <br />
+      <p>{{ textstelle() }}</p>
+    </div>
+  </div>
+  <div class="game-control game-body-child">
+    <button mat-fab extended (click)="nextVerse()">Weiter</button>
+  </div>
+</div>
