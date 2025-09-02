@@ -1,0 +1,44 @@
+.auth {
+    height: 100%;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-body {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.header {
+    font-family: var(--headerfont);
+    color: var(--title-color);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.toggle-mode {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.button.link {
+    background: none;
+    border: none;
+    color: var(--title-color);
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.button.link:hover {
+    color: var(--text-color);
+}

@@ -17,6 +17,7 @@ type Cloud = {
   imports: [CommonModule, MatButtonModule, MatInputModule],
   templateUrl: './read3distraction.component.html',
   styleUrl: './read3distraction.component.scss',
+  standalone: true
 })
 export class Read3distractionComponent {
   instructions = 'Lese den Vers 3 mal duch.';

@@ -4,7 +4,8 @@ import { Component } from '@angular/core';
   selector: 'app-game-title',
   imports: [],
   templateUrl: './game-title.component.html',
-  styleUrl: './game-title.component.scss'
+  styleUrl: './game-title.component.scss',
+  standalone: true
 })
 export class GameTitleComponent {
 

@@ -4,7 +4,8 @@ import { Component, input } from '@angular/core';
   selector: 'app-readwithemogji',
   imports: [],
   templateUrl: './readwithemogji.component.html',
-  styleUrl: './readwithemogji.component.scss'
+  styleUrl: './readwithemogji.component.scss',
+  standalone: true
 })
 export class ReadwithemogjiComponent {
   instructions = 'Lese den Vers 3 mal duch.'

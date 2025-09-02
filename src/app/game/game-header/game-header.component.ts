@@ -6,7 +6,8 @@ import { GameTitleComponent } from "./game-title/game-title.component";
   selector: 'app-game-header',
   imports: [GameNavComponent, GameTitleComponent],
   templateUrl: './game-header.component.html',
-  styleUrl: './game-header.component.scss'
+  styleUrl: './game-header.component.scss',
+  standalone: true
 })
 export class GameHeaderComponent {
 

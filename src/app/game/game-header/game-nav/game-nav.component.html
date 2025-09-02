@@ -1,7 +1,13 @@
 <div class="game-nav">
     <div class="nav-icon" [class.change]="isChanged" (click)="toggleNavIcon()">
-    <div class="nav-icon-bar1"></div>
-    <div class="nav-icon-bar2"></div>
-    <div class="nav-icon-bar3"></div>
+        <div class="nav-icon-bar1"></div>
+        <div class="nav-icon-bar2"></div>
+        <div class="nav-icon-bar3"></div>
     </div>
+    <nav class="nav-menu" [class.open]="isChanged">
+        <ul>
+            <li><a routerLink="/account" (click)="toggleNavIcon()">Account</a></li>
+            <li><a routerLink="/game" (click)="toggleNavIcon()">Game</a></li>
+        </ul>
+    </nav>
 </div>

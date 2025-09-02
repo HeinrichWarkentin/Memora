@@ -3,6 +3,8 @@
 // For more information: https://material.angular.dev/guide/theming
 @use '@angular/material' as mat;
 @use './_theme-colors' as mytheme; // location of generated file
+@use './_shared.scss';
+
 html {
   @include mat.theme((
     color: (
@@ -35,6 +37,10 @@ $text-color: #ffffff;
 
 $textfont: 'Ruda';
 $headerfont: 'Rowdies';
+
+* {
+  box-sizing: border-box;
+}
 
 body {
   background-color: #bdbdbd;

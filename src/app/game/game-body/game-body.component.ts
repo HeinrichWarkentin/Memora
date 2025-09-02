@@ -10,7 +10,8 @@ import { ReadwithemogjiComponent } from "./games/readwithemogji/readwithemogji.c
   selector: 'app-game-body',
   imports: [Read3timesComponent, Read3distractionComponent, ReadwithemogjiComponent],
   templateUrl: './game-body.component.html',
-  styleUrl: './game-body.component.scss'
+  styleUrl: './game-body.component.scss',
+  standalone: true
 })
 export class GameBodyComponent {
   constructor(public gameService: GameService) {}

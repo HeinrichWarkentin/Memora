@@ -7,7 +7,8 @@ import { GameService } from '../../../../game.service'; // Importiere den Servic
   selector: 'app-read3times',
   imports: [MatButtonModule, MatInputModule],
   templateUrl: './read3times.component.html',
-  styleUrl: './read3times.component.scss'
+  styleUrl: './read3times.component.scss',
+  standalone: true
 })
 export class Read3timesComponent {
   instructions = 'Lese den Vers 3 mal duch.'
